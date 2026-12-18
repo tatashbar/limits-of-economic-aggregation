@@ -1,0 +1,9 @@
+PASS (r+1)(d-1) > 2d >= r(d-1) for 2 <= d < 500
+r for d = 2..8: [4, 3, 2, 2, 2, 2, 2]
+PASS (d+1)! even for d >= 1
+PASS d - 1 >= 1 and 2(d-1) > d-1 for d >= 2
+PASS moment curve l = 2d+1: any 2d+2 of the vertices 0..N affinely independent (d=2,N=8; d=3,N=9)
+d=2: b = 63 nonempty faces of the d-skeleton of the (2d+2)-simplex
+d=3: b = 255 nonempty faces of the d-skeleton of the (2d+2)-simplex
+d=4: b = 1023 nonempty faces of the d-skeleton of the (2d+2)-simplex
+RESULT: PASS

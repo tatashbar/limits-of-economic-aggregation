@@ -1,0 +1,3 @@
+A. Prop 9.2: decomposition, grid update, permanent list, error recursion: checked (120 random runs)
+B. compression of corrections: |Yhat-Y|<=1/b, |dhat-d|<=4E/b, nested clipping, inversion: checked (60 lists)
+RESULT: PASS

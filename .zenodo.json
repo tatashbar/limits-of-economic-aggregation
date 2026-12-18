@@ -1,0 +1,288 @@
+{
+  "title": "The Limits of Economic Aggregation: Heterogeneous Agents, Policy Switching, and Sharp Approximation Bounds",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-18",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>The Limits of Economic Policy — Research Series, Paper IV.</p><p>A policymaker stores k real statistics of a population before learning which reforms will follow. We measure worst-case forecast errors over all initial distributions and policy paths under stated Lipschitz budgets. In a transfer economy whose reforms mix pooled quantiles, the exact joint error for demand and surplus across all thresholds is 1/[2(1+sqrt(2) k)^2] at every horizon, and the lower bound holds for every continuous encoder. With two thresholds, exact forecasts need twice as many coordinates as there are distinct policy histories, and their packing count gives each tolerance's budget up to constants. For almost every retention rate rho in (1/2,1) the long-run demand error is (1+k)^(-2-3 log2(1/rho)+o(1)), using a restricted projection theorem of Gan, Guo and Wang; for some rates no power law holds. For general economies we give rank tests and finite certificates of impossibility; no algorithm decides all computable Lipschitz cases. A d-dimensional set of reports can require 2d+1 coordinates at one date. Under price feedback we find the long-run error at every budget. With price-sensitive private deposits, switching policies raises the exact price dimension from h to 2^(h+1)-2. Five changes to the Social Security taxable maximum separate compression error from a mistaken population forecast. This is Paper IV of the series \"The Limits of Economic Policy\", which has seven papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.3 (OpenAI) and Claude Fable 5.2 (Anthropic), along with his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the results, their proofs and the first version of the text were obtained with Astra; separate checks, made with Claude Fable 5.2, went through the proofs, recomputed the printed numbers, in exact arithmetic where possible, and compared the cited results with their sources and the data with the published tables, and led to corrections (a step in the proof of Theorem 5.4 and an argument in Section 11.1 were corrected, a missing step in the proof of Theorem 5.5 was supplied, the floor of Theorem 7.1 was strengthened with a written-out argument, the dependence of Theorems 4.2, 4.3 and C.1 and Proposition C.2 on a cited theorem of Gan, Guo and Wang was stated where they are, the entry rule of Section 11.2 and the clipping of Section 11.4 were stated, the inputs of Section 11 were printed, several statements were made more exact and several proofs were written out in full, numbers that no program recomputes were dropped, and credits to earlier work were added). The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The line-by-line verification was delegated to a second AI system, Claude Fable 5.2, which checked the arguments in separate readings and corrected them where needed. The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The programs and their saved outputs are at https://github.com/tatashbar/limits-of-economic-aggregation; README.md gives the commands.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: paper, saved outputs and text CC BY 4.0; programs MIT.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "exact aggregation",
+    "heterogeneous agents",
+    "distribution compression",
+    "nonlinear widths",
+    "Bernoulli convolutions",
+    "van Kampen-Flores theorem",
+    "policy switching"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1086/696046",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25374272",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25374124",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25372833",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01896131",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/bull/1634",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/070687542",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1088/0951-7715/22/2/008",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00029-021-00625-6",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1112/blms/bdu049",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4064/fm-20-1-177-190",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.euroecorev.2021.103997",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10208-021-09494-z",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0304-4068(74)90032-9",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jedc.2008.12.008",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01171759",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1073/pnas.0437847100",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.20955/wp.2026.028",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4310/cjm.240930233934",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9947-1962-0137961-5",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jat.2005.11.016",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.4230/LIPIcs.SOCG.2015.507",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0025-5718-69-99647-1",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/1906943",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.15559/17-VMSTA88",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3982/QE2190",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22143017",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1006/jath.2001.3626",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/B978-0-444-53759-1.00006-6",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1086/250034",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0165-1765(82)90002-7",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/2938225",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0022-0531(74)90100-8",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9904-1934-05978-0",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9947-1977-0487187-1",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01457921",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-3-0348-8380-1_2",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1090/S0002-9939-1969-0247135-7",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2307/1913184",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00332-002-0506-0",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0362-546X(76)90008-0",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1070/RM1960v015n03ABEH004093",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1070/SM1969v009n02ABEH002052",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/1118101",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1017/CBO9780511525919",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02940628",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.21033/wp-2026-14",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.2143/AST.26.1.563234",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/tatashbar/predictive-limits-of-nash-equilibrium",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/tatashbar/limits-of-market-stability",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/tatashbar/limits-of-mechanism-design",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/tatashbar/limits-of-economic-aggregation",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "version": "1.0",
+  "language": "eng"
+}

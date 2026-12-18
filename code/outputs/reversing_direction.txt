@@ -1,0 +1,29 @@
+PASS price at mean +1 is (sqrt17-3)/2 <= 9/16
+PASS price at mean -1 is (5-sqrt17)/2 >= 7/16
+PASS exact: 17*64 <= 33^2 and (5 - 7/8)^2 >= 17
+price slope range on grid: 0.059714999709336206 0.0625
+PASS price slope in [1/25, 1/12]
+PASS mean recovered from price
+max report / code discrepancy on random words: 9.159339953157541e-16
+PASS six-coordinate code is exact and recursive
+dim W_2 inside the square: [4, 4, 4, 4]  outside: [5, 5, 5, 5, 5, 5]
+PASS dim W_2 = 4 inside the central square
+dim W_2 at laws with |x| or |y| > 1/2: [5, 5, 5, 5, 5, 5, 5]
+PASS dim W_2 = 5 outside the central square
+grid max ||P||_inf = 1.0  grid max Lipschitz quotient = 2.9502000000000064
+PASS ||P||_{inf->inf} <= 3/2
+PASS Lip of P in (x,y), sup norm, <= 6
+min eigenvalue along the path: 0.12499999999999997  largest step of w: 0.00039999997600083777
+PASS w(t) is an eigenvector with eigenvalue >= 1/8 (min 1/8 at |x| = 1/4 on top)
+PASS w continuous along the path (small steps)
+PASS w(1) = -w(0)
+PASS path closes: p(1) = p(0)
+PASS 1/(8 sqrt2) - 6 tau > 1/32 at tau = 1/128 (exact)
+PASS tau/64 = 1/8192
+PASS price gap 2 tau/25 >= tau/32 and R gap tau >= tau/32
+smallest antipodal report gap / tau: 0.09192277817750703
+PASS antipodal report gap >= tau/32 on all samples
+PASS mu_1(z) = mu_0(z with fifth coordinate reversed)
+W1 difference quotients of R_1 near y = 1: [np.float64(2.498), np.float64(2.49979999999983), np.float64(2.4999799999925187)]
+PASS R has W1 constant 5/2 (> 2), still within the 1/10 scaling
+RESULT: PASS

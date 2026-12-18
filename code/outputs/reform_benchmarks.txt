@@ -1,0 +1,22 @@
+static k=8 moments   C 0.007458 W 0.000158 (4096 panels W 0.000158); printed (0.007458, 0.000158)
+static k=8 bins      C 0.008927 W 0.007826 (4096 panels W 0.007826); printed (0.008927, 0.007826)
+static k=8 envelope  C 0.003187 W 0.000673 (4096 panels W 0.000673); printed (0.003187, 0.000673)
+rank path k=2: moments C 0.098144 W 0.023685  bins C 0.150308 W 0.059840  envelope C 0.028256 W 0.012564
+rank path k=4: moments C 0.042724 W 0.018052  bins C 0.080543 W 0.022814  envelope C 0.009437 W 0.003743
+rank path k=8: moments C 0.050130 W 0.015816  bins C 0.042224 W 0.009354  envelope C 0.002761 W 0.000718
+rank path k=16: moments C 0.025149 W 0.013768  bins C 0.033119 W 0.008150  envelope C 0.000869 W 0.000107
+rank path k=32: moments C 0.029468 W 0.010078  bins C 0.012664 W 0.001880  envelope C 0.000233 W 0.000043
+independent replacement k=8 moments   C 0.004701 W 0.000931; printed (0.004701, 0.000931)
+independent replacement k=8 bins      C 0.033169 W 0.022194; printed (0.033169, 0.022194)
+independent replacement k=8 envelope  C 0.000411 W 0.000221; printed (0.000411, 0.000221)
+quadrature 64 vs 512 panels: 530 queries, largest change 1.592e-07 (printed: below 1.61e-7)
+income k=8 rho=.65 moments   C 0.019202 W 0.000945; printed (0.019202, 0.000945)
+income k=8 rho=.65 radau     C 0.001296 W 0.000051; printed (0.001296, 5.1e-05)
+income k=8 rho=.65 bins      C 0.033669 W 0.002418; printed (0.033669, 0.002418)
+income k=8 rho=.65 envelope  C 0.002497 W 0.000345; printed (0.002497, 0.000345)
+two original laws k=8 radau C 0.000629 W 0.000133; printed (.000629, .000133)
+income rho=.95 k=8: envelope C 0.001522, radau C 0.002379; printed .001522 vs .002379
+income k=32 pooled rho, mesh=0.0: max W radau 0.0000024, envelope 0.0000219; printed (2.4e-06, 2.19e-05); envelope excess over eps+rounding bound 0.00e+00
+income k=32 pooled rho, mesh=6.103515625e-05: max W radau 0.0000542, envelope 0.0000226; printed (5.42e-05, 2.26e-05); envelope excess over eps+rounding bound 0.00e+00
+Radau moment-reproduction residual (max over all uses): 3.48e-14
+RESULT: PASS

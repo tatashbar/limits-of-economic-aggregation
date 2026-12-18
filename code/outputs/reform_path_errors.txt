@@ -1,0 +1,10 @@
+k =  2: moments C 0.098144 W 0.023685  bins C 0.150308 W 0.059840  envelope C 0.028256 W 0.012564
+k =  4: moments C 0.042724 W 0.018052  bins C 0.080543 W 0.022814  envelope C 0.009437 W 0.003743
+k =  8: moments C 0.050130 W 0.015816  bins C 0.042224 W 0.009354  envelope C 0.002761 W 0.000718
+k = 16: moments C 0.025149 W 0.013768  bins C 0.033119 W 0.008150  envelope C 0.000869 W 0.000107
+k = 32: moments C 0.029468 W 0.010078  bins C 0.012664 W 0.001880  envelope C 0.000233 W 0.000043
+PASS envelope errors within eps_k at every k (tolerance 2e-7)
+PASS k = 8 values equal the rank-adjustment rows of Table 3 to six decimals
+PASS no failure inside the benchmark functions
+wrote paper/reform_path_errors.pdf
+RESULT: PASS

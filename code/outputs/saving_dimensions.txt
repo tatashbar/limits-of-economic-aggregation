@@ -1,0 +1,26 @@
+PASS household optimum y = clip(x/2 - i/4, 0, 1/4) (grid search), D_i = 4y = [2x-i]_0^1, independent of P
+PASS clearing: P - 1 = int r_i dmu in [0,1]
+PASS D_i([v]) = [2v-i] and D_{m,j}(x) = [2^m x - j] for all words of length <= 5
+PASS B'(t) = 2 rho {B((i+t)/2) - B((i+1)/2)} on [0,1], int D_i = 2{B(i/2) - B((i+1)/2)}
+    h=1: perm price 1,1; perm joint 2,2; switch price 2; switch joint 2
+    h=2: perm price 2,2; perm joint 3,3; switch price 4; switch joint 4
+    h=3: perm price 3,3; perm joint 4,4; switch price 8; switch joint 8
+    h=4: perm price 4,4; perm joint 5,5; switch price 16; switch joint 16
+    h=5: perm price 5,5; perm joint 6,6; switch price 32; switch joint 32
+    h=6: perm price 6,6; perm joint 7,7; switch price 64; switch joint 64
+    h=7: perm price 7,7; perm joint 8,8; switch price 128; switch joint 128
+PASS exact dimensions (rank modulo constants): permanent h and h+1, switching 2^h and 2^h, h = 1..7
+PASS rho = 0: first-date dimensions (1, 2, 2, 2) equal the h = 1 values (1,2,2,2)
+PASS price-only gap strict for every h; joint gap strict exactly for h > 1
+PASS exact codes (switching grid 2^h, permanent price list h, permanent joint list h+1) reproduce all reports
+PASS permanent list entries 2^-s int G_s are 1-Lipschitz functions of the type
+PASS D_i = (-4 r_i + 8 r_{1-i})/3 on [0,1]
+PASS Delta_s F_j = d_s 1{s=j}, d_0 = 1/4, d_s = 1/8 (s,j <= 8,11), and the reflected version for i = 1
+PASS Gamma_s: coefficients >= 0 with sum <= 1, Gamma_s G_j = (3/32) 1{j=s} (s <= 8)
+PASS switching lower bound: saving gap rho^(m-1)/n exactly, recovered from the two price reports
+PASS permanent lower bounds: price gap (3/32)/sum rho^-l, joint gaps; error >= 3/(64 sum), >= 1/(20 sum) (at a date-zero coordinate the combination gives 1/(10 sum))
+PASS quantile proxies: error from date M on <= rho^M/n (exact; worst ratio 0.667)
+PASS phase-one formula [4v - 2iA]_0^{2A} is 6-Lipschitz in (v, A) with the sup norm
+PASS largest power of two n with 2n+2 <= k satisfies n >= (k+1)/8 for 6 <= k < 20000
+PASS permanent truncation: price exact before date k then error <= rho^k; joint exact before k-1 then <= rho^(k-1)
+RESULT: PASS

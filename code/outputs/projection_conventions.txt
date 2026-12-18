@@ -1,0 +1,6 @@
+PASS G1: the full grid of spacing delta = 2^-m on [-1,1] is a delta-net in the sense of GGW (2.4)
+PASS G2: gamma'(t) = v(t) and det[gamma',...,gamma^(n)] = 1 for the moment curve, n = 2..7
+PASS G3: explicit admissible alpha, D/K, b with C_K = 10^{10K}; exponent gap >= tau/4 > 0
+PASS G4: C.2 pigeonhole: fraction of heavily captured words >= (A delta)/6 = delta^{2b}/6 for A = delta^{-1+2b}
+
+RESULT: PASS

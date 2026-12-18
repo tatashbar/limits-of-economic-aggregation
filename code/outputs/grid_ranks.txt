@@ -1,0 +1,6 @@
+   p=1 identity: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+   p=1/8 shift : [1, 2, 3, 4, 5, 6, 7, 8, 8, 8]
+   all grid thresholds identity: [8, 8, 8, 8, 8, 8, 8, 8, 8, 8]
+PASS p=1/8 with the downward shift: ranks 1,2,...,8 then 8
+PASS p=1 identity: rank 1; all grid thresholds identity: rank 8
+RESULT: PASS

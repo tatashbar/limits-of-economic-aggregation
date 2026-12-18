@@ -1,0 +1,12 @@
+#S_m for m = 0..19 by the pair recursion: [1, 2, 4, 7, 12, 20, 33, 54, 88, 143, 232, 376, 609, 986, 1596, 2583, 4180, 6764, 10945, 17710]
+PASS #S_3 = 7 at the golden ratio, so d_4 = 14
+d_20(rho0) = 35420
+PASS d_20(rho0) = 35,420
+PASS direct enumeration of 2^19 words gives the same #S_19
+PASS 2^20 = 1,048,576
+PASS rho < rho0 (so |rho - rho0| = rho0 - rho)
+PASS |rho - rho0|/(1 - rho) < 1.21e-20 (exact)
+PASS the ratio lies in (1.200e-20, 1.201e-20)
+PASS rho lies in (1/2, 1)
+PASS d_20(rho0) <= floor(2^20/20) = 52,428
+RESULT: PASS

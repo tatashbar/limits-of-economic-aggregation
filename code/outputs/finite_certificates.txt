@@ -1,0 +1,6 @@
+PASS Theorem 6.1 toy: finite test fails for k=1 (certificate of impossibility)
+PASS Theorem 6.1 toy: finite test succeeds for k=2
+PASS path-tree rounding: state and code gaps <= a_t delta, b_t delta (attained by linear systems)
+PASS Prop 6.2: tent on [2^-n-1, 2^-n] is 1-Lipschitz with peak 2^-n-2 (n=1..6)
+PASS Prop 6.2: halting case gives k+1 report functions independent modulo constants (k=0..5)
+RESULT: PASS

@@ -1,0 +1,12 @@
+Prop 11.1: identity, crossing argument (400 random coders), chord bound: checked
+Grid ranks (identity p=1, shift p=1/8, all thresholds): {1: (1, 1, 8), 2: (1, 2, 8), 4: (1, 4, 8), 8: (1, 8, 8), 10: (1, 8, 8)}
+held-out bins: C gap = rho^4*1/20, W gap = rho^4*1/800
+held-out moments: C gap = rho^4*1/640, W gap = rho^4*11/51200
+Radii p/20, p^2/40 (exact on 41 thresholds), $41,865 and $2,093.25: checked
+(26) verified symbolically; 2022 base: tau D d = 3286, min k with 3286 eps_k <= 1: 28
+  base 2018 cap 128400: A/D = 0.6420 >= 2/(3-tau) = 0.6807? False
+  base 2019 cap 132900: A/D = 0.6645 >= 2/(3-tau) = 0.6807? False
+  base 2020 cap 137700: A/D = 0.6885 >= 2/(3-tau) = 0.6807? True
+  base 2021 cap 142800: A/D = 0.7140 >= 2/(3-tau) = 0.6807? True
+  base 2022 cap 147000: A/D = 0.7350 >= 2/(3-tau) = 0.6807? True
+RESULT: PASS

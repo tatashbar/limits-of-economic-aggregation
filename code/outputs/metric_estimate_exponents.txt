@@ -1,0 +1,10 @@
+PASS E1: Delta >= 0, 2Y+U >= T, Y >= U, Y = U or Y = Delta, U + Delta >= T/2, U + Y <= T
+PASS E2: case q >= s, block decay >= p s T + (1-p)(xi s U + Delta) >= [p+(xi/6)(1-p)] d_q T (404800 cases)
+PASS E3: case 2 = q < s <= 3, decay >= 2pT + (1-p)(xi s U + Delta) >= [p+(xi/6)(1-p)] 2T (211200 cases)
+PASS E4: case q = 1, decay >= pT + (1-p)(xi U + Delta) >= [p+(xi/6)(1-p)] T (440000 cases)
+PASS E5: case q = D (U = O(1), first block free): decay >= [p + (1-p)/6] s T - O(1)
+PASS E6: closing step j + d_q T' >= d_q T (also when truncated or clamped at zero)
+PASS E7: p_q = p + 6^{-(D-q+1)}(1-p), common gain 6^{-D}(1-p), finitely many rounds to 1-eps
+PASS E8: pruning (2N+1)N^-7 plus Markov N^-8 * N(N+1) * D <= 6D N^-5 (summable over N)
+
+RESULT: PASS

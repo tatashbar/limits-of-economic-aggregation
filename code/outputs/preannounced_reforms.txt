@@ -1,0 +1,22 @@
+PASS p(y,d) = 1-(1/2+y)d from the maximizing-score equation
+PASS C - 1/2 = F(y,d) = y-(1/2+y)d+(1/4-y^2)d^2/2
+PASS objective curvature -y-1/2 < 0 (strictly concave)
+PASS score 2-d lies in [p, p+1] on y in [0,1/8], d in [0,1/4] (rational grid)
+PASS dF/dy = 1-d-y d^2, dF/dd = -(1/2+y)+(1/4-y^2)d
+PASS F increasing in y, decreasing in d, |dF/dd| <= 1 on the rectangle (corner bounds)
+PASS F(y,2y) = -3y^2/2 - 2y^4 <= 0, so d(y) in [0,2y]
+PASS max |phi''| = 8 on [-1,1] for phi = (1-u^2)^2
+PASS bump is C^1 at the ends of its support
+PASS bump curvature 2E*8/w^2 = 1/4 with E = w^2/64; plus base 1/8 gives 3/8 <= 1/2
+PASS B_t = 2 eps_m (L Lambda^t - 1)/(L-1) (equality case) and D_t <= rho^t + 2 eps_m L (Lambda^t - rho^t)/(L-1)
+PASS J(D*) = D*
+PASS positive fixed point of x -> rho x + (1-rho) J(eta x) is (L eta - 1)/(2 L eta)
+PASS d/dx [2x + log(1-x)] = 2 - 1/(1-x) >= 0 on [0,1/2], value 0 at 0
+PASS example rho=0.6, L=2: j=5, m=6, k>=14, floor 1/8
+    k=1 rho=0.6 L=2.0: E=2.649e-08, Delta_400=0.250000, D*=0.250000
+    k=2 rho=0.6 L=2.0: E=1.177e-08, Delta_400=0.250000, D*=0.250000
+    k=1 rho=0.0 L=3.0: E=1.177e-08, Delta_400=0.333333, D*=0.333333
+    k=2 rho=0.3 L=1.5: E=2.093e-08, Delta_400=0.166667, D*=0.166667
+PASS lower-bound construction (numerical): lower demand 1/2, gaps, Delta recursion, liminf Delta >= D*
+PASS two-enclosure upper bound (numerical): enclosure holds, error <= (L-1)/(4L) (worst error/floor 0.062)
+RESULT: PASS

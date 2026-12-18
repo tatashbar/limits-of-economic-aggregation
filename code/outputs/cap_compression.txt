@@ -1,0 +1,27 @@
+PASS equation (26) equals direct integration (exact, 12 cases)
+
+uncompressed prior forecasts: {2019: (16.9419, 10.2831), 2020: (18.0318, 10.8529), 2021: (19.1161, 11.4021), 2022: (16.5654, 9.7962), 2023: (50.7939, 29.5697)}
+Method                  2023 cash  2023 util   max cash   max util   per-year raw (cash, util)
+Interpolated moments       53.966     31.764     19.116     12.830   {2019: (0.0, -1.326), 2020: (0.0, -1.398), 2021: (0.0, -1.428), 2022: (0.0, -1.102), 2023: (53.966, 31.764)}
+PASS Interpolated moments: printed row (53.966, 31.764, 19.116, 12.83) reproduced to three decimals
+Positive moments           51.213     29.834      0.419      0.264   {2019: (16.673, 10.098), 2020: (17.765, 10.672), 2021: (18.876, 11.241), 2022: (16.326, 9.639), 2023: (51.213, 29.834)}
+PASS Positive moments: printed row (51.213, 29.834, 0.419, 0.264) reproduced to three decimals
+Midpoint bins             220.491    139.565    231.485    159.558   {2019: (248.427, 169.841), 2020: (234.835, 158.135), 2021: (220.282, 145.927), 2022: (200.743, 130.884), 2023: (220.491, 139.565)}
+PASS Midpoint bins: printed row (220.491, 139.565, 231.485, 159.558) reproduced to three decimals
+Separate zero bin          50.794     29.580      0.538      0.374   {2019: (17.479, 10.657), 2020: (18.405, 11.111), 2021: (19.343, 11.558), 2022: (16.877, 10.004), 2023: (50.794, 29.58)}
+PASS Separate zero bin: printed row (50.794, 29.58, 0.538, 0.374) reproduced to three decimals
+Envelope                   50.794     29.495      5.983      3.832   {2019: (19.916, 12.148), 2020: (22.324, 13.591), 2021: (25.099, 15.234), 2022: (20.066, 11.963), 2023: (50.794, 29.495)}
+PASS Envelope: printed row (50.794, 29.495, 5.983, 3.832) reproduced to three decimals
+interpolated moments without the clip (cash, utility): {2019: (-13.382, -10.538), 2020: (-12.187, -9.649), 2021: (-3.626, -3.839), 2022: (-8.214, -6.484), 2023: (53.966, 31.764)}
+PASS interpolated moments: the printed row implies negative utility-loss forecasts in 2019-2022
+2019: envelope errors cash 2.974, utility 1.865; guarantee 14.639; hypothesis A/D>=2/(3-tau): False
+PASS 2019: envelope within the Proposition 11.2 guarantee
+2020: envelope errors cash 4.292, utility 2.738; guarantee 13.718; hypothesis A/D>=2/(3-tau): False
+PASS 2020: envelope within the Proposition 11.2 guarantee
+2021: envelope errors cash 5.983, utility 3.832; guarantee 12.737; hypothesis A/D>=2/(3-tau): True
+PASS 2021: envelope within the Proposition 11.2 guarantee
+2022: envelope errors cash 3.500, utility 2.167; guarantee 11.694; hypothesis A/D>=2/(3-tau): True
+PASS 2022: envelope within the Proposition 11.2 guarantee
+2023: envelope errors cash 0.000, utility 0.075; guarantee 10.836; hypothesis A/D>=2/(3-tau): True
+PASS 2023: envelope within the Proposition 11.2 guarantee
+RESULT: PASS

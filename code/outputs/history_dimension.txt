@@ -1,0 +1,21 @@
+PASS rho=1/2: #S_m = 2^m (m<=12); d_10 = 1024
+PASS golden ratio: strings 110 and 001 have the same S
+PASS golden ratio: #S_3 = 7, so d_4 = 14
+PASS rho<=1/2: gaps in S_m at least 1, max S = rho^-m - 1 (5 values, m<=10)
+PASS D_p(x) = int_0^x min(t,g)dt in local coordinates; R_{delta_p}+B_p = 0 on I_p (exact, 200 pairs)
+PASS (7): centers solve the equation; same-list separation >= c rho^{2m}/2; lists and ends fit w (exact)
+PASS bump: max |phi''| on [-1,1] is 8, so |R''| <= 1/4; phi'(+-1)=0
+PASS decoder storage 2^{M-1} + 2 sum 2^{j-1} + 2 <= 3*2^M (M=1..59)
+PASS rho^M E/(1-rho) = rho^{5M}/[8(1-rho)^5]
+PASS grouping: 2^{2M-m-1} groups, S-variation <= rho^{-(2m-2M)}, y-length <= rho^{2M}/(1-rho)^2
+PASS upper constant 12^alpha/[8(1-rho)^5] covers every k with M = floor(log2(k/6))
+PASS shift identity (6), Phi_{p,0}(R) = f(p), features in [-1/2,1] (grid, random laws)
+PASS exact list of 2#S_{h-1} entries reproduces every report up to date h-1 (grid)
+PASS bumps: |R''|<=1/4 and each feature moves by exactly w^2 u_j/32 (grid)
+   decoder a=0.3 b=0.7 rho=0.5 M=3: coordinates 40, worst error 2.121e-08, bound 1.221e-04
+   decoder a=0.3 b=0.7 rho=0.5 M=4: coordinates 80, worst error 2.058e-09, bound 3.815e-06
+   decoder a=0.2 b=0.7 rho=0.4 M=2: coordinates 20, worst error 1.051e-08, bound 1.686e-04
+   decoder a=0.2 b=0.7 rho=0.4 M=3: coordinates 40, worst error 8.054e-12, bound 1.726e-06
+   decoder a=0.1 b=0.6 rho=0.45 M=2: coordinates 20, worst error 4.211e-07, bound 8.457e-04
+PASS recursive decoder: error at every date <= rho^{5M}/[8(1-rho)^5] (25 dates, random laws and paths)
+RESULT: PASS

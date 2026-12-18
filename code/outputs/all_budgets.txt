@@ -1,0 +1,12 @@
+PASS a+ - a = (1-2a) 2LE/(1+2L(t+E)) when t-E > 0
+PASS J(2E) <= 2E  <=>  1 + 4LE - L >= 0  <=>  E >= (L-1)/(4L)
+PASS (14) on 20000 random rational cases with E >= (L-1)/(4L)
+PASS k=1: first knot s_1 = sqrt 2 and s_1 - d = 1
+PASS on [1, sqrt2]: 1 + tau - 4V = (s-3/2)^2 + 7/4 - sqrt 2 > 0
+PASS first knot exceeds 1 only for k = 1 (k = 1..49)
+PASS k_floor formula equals the direct search min{k: eps_k <= (L-1)/(4L)} (3000 values of L)
+PASS example L = 2: k_floor = 1, eps_1 = 0.0858 <= 1/8, zero coordinates give 1/2
+PASS (15) for k = 1..200 on a 20001-point grid
+PASS bias update: |Iw - 2jV| <= E for admissible a <= j <= a + 2E(1-2a); |dw_i/da| <= 1
+PASS plateau scheme (numerical): invariant <= E and report error <= E (worst ratios 1.000, 1.000)
+RESULT: PASS

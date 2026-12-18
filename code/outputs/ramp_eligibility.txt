@@ -1,0 +1,7 @@
+PASS strict headcounts: 1{a>1} (concentrated) and (1{a>0}+1{a>2})/2 (dispersed)
+PASS ramp expectations of the two laws differ by 1/2 at a = 1 for all w <= 1
+PASS decoder error <= min(2/k, 1/(2wk^2)) <= 4 min(1/N, 1/(wN^2)) on 60 random laws x 81 thresholds
+PASS w <= 1/(2N): gap exactly 1/N at the right endpoint of a saturated cell; 1/(2N) >= (1/32) min
+PASS w > 1/(2N): degree <= 2, N independent cells, gap exactly 1/(16N^2 w), half gap >= (1/32) min
+PASS slopes s_i - a of f_hat lie in [-1, 2]; ramp decoder is (2+2)/w <= 6/w Lipschitz in a and 2/w in code
+RESULT: PASS

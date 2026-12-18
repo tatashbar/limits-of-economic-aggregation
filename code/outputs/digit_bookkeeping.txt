@@ -1,0 +1,21 @@
+PASS C.1: 1-alpha+D/K+C_K sqrt b < 3tau/4 and the box-count exponents contradict for large m
+PASS C.1: total length O(delta^b); d-th power sums converge for d > 1 - b/(1+1/K)
+PASS C.2: average >= A and values <= X force a fraction >= A/(2X) of words with >= A/2 (A/(2X) = delta^{2b}/6)
+PASS D.1: Y, Delta relations and U + Delta >= T/2 on a grid
+PASS D.1 case q >= s: exponent >= p s T + (1-p)(xi s U + Delta) >= [p + (xi/6)(1-p)] s T
+PASS D.1 case 2 = q < s <= 3: exponent >= 2pT + (1-p)(xi s U + Delta) >= [p + (xi/6)(1-p)] 2T
+PASS D.1 case q = 1: exponent >= pT + (1-p)(xi U + Delta) >= [p + (xi/6)(1-p)] T
+PASS C_0 = 16/31
+PASS deposit interior (0<C_0<1) and clearing s = P - 1 = 14/93 in [0,1]
+PASS C_0 solves D = [B(x - t_0 - gamma s)]_0^1 with s = x - D/R
+PASS dC_0/dx = 480/31
+PASS dividing by 8 alone exceeds the unit encoder bound; 1/(8B) restores it
+PASS slope B(1-gamma)/(1-gamma/2) divided by 8B equals 30/248 < 1 for every B
+PASS parity laws agree on every proper subset of attributes; product expectation differs by 2^-(d-1) (d<=6)
+illustration: log2 Q_m(rho) / m, 2^-m separated packing of the 2^m digit sums
+  rho = 0.5500: m = 10, 14, 18 -> [0.958, 0.969, 0.975]
+  rho = 0.6180: m = 10, 14, 18 -> [0.786, 0.76, 0.745]
+  rho = 0.7000: m = 10, 14, 18 -> [0.945, 0.97, 0.978]
+  rho = 0.8000: m = 10, 14, 18 -> [0.925, 0.961, 0.979]
+  rho = 0.9000: m = 10, 14, 18 -> [0.975, 0.986, 0.982]
+RESULT: PASS

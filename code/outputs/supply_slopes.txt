@@ -1,0 +1,22 @@
+PASS root: exact, in [0,1], 1/(1+lambda)-Lipschitz and nondecreasing in a, moves <= sup change of f
+PASS k = 0: extreme demands a/(1+lam), (a-1)_+/(1+lam); half-gap max 1/(2(1+lam)) attained at a = 1
+PASS Theorem 8.1 separating family: gap m_i/(4n), identity m_i/(1+lam C_i), Delta >= gap/(1+lam C_i), error >= D/8
+PASS grid repair: nonexpansive, monotone with steps <= 1/k, fixes valid data
+PASS grid decoder error <= 1/(k(1+lambda)) (exact; worst ratio 0.374)
+PASS (17): sup_a |r_mu - r_nu| <= 2 sup |h_mu - h_nu| on 120 random pairs (worst ratio 1.068)
+PASS transformed-law decoder: error <= B/(1+sqrt2 k)^2 + grid tolerance (worst ratio 0.721)
+PASS 1-e^{-v} >= (1-e^{-1}) min(v,1) on [0,50]
+PASS constants of Theorem 8.1: both constructions within 2D/(1-1/e); k=0 and lambda=0 values within the bounds
+PASS Prop 8.2: J(t) = max_y{y g(t) - h(y)} = int_0^t X/(1+lam s), A = (1+lam t)J - lam int J, r(a) = max_t (at-A)/(1+lam t)
+PASS Prop 8.2: lambda(t-c)/(1+lambda t) <= 1-exp(-L/N) between consecutive anchors
+    ratios of upper and lower bound expressions to log(1+lam)/(4 lam k^2):
+      lambda=1 k=1e+02: upper/target=1.29679 lower/target=0.67092
+      lambda=1 k=1e+04: upper/target=1.02721 lower/target=0.95785
+      lambda=1 k=1e+06: upper/target=1.00270 lower/target=0.99567
+      lambda=1 k=1e+08: upper/target=1.00027 lower/target=0.99957
+      lambda=100 k=1e+02: upper/target=1.91973 lower/target=0.51772
+      lambda=100 k=1e+04: upper/target=1.06645 lower/target=0.92894
+      lambda=100 k=1e+06: upper/target=1.00646 lower/target=0.99181
+      lambda=100 k=1e+08: upper/target=1.00064 lower/target=0.99940
+PASS Prop 8.2: both bounds divided by L/(4 lambda k^2) tend to 1
+RESULT: PASS

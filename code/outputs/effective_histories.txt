@@ -1,0 +1,13 @@
+PASS greedy packing from the top equals the brute-force maximum (300 random sets, exact)
+PASS packing comparison P(s) <= (1+2r/s) P(r) and P(sqrt(eta)/4) <= 9 P(sqrt(eta)) (exact)
+PASS history weights: rho^m <= x for every history, rho^L >= (1-rho)x for a shortest one (exact)
+PASS local maximizer = a x/(2-x) or a - 2g(1-x)/x, slope in x >= c/2 (exact, 4 threshold pairs)
+PASS lower bound: bumps of radius c r/(32 sqrt x) are inside (0,2) and disjoint on 48 packings
+PASS lower-bound constant (1-rho)c^2 r^2/32768 and r = 256 sqrt(eta)/(c sqrt(1-rho)) gives 2 eta
+   largest observed weighted interpolation error / (8 r^2): 0.380
+PASS upper bound: y-lengths, arguments >= z/3, weighted errors <= r^2/2 and 8r^2 = eta/2
+PASS decoder for late histories: ||f_{delta_b}-f_{delta_a}|| = g, rho^J + (1+g)/2 <= 1
+PASS menu: hinge columns of distinct positive thresholds plus constants have full rank (exact)
+PASS menu in {0,1}: f(1) = 1 - EX = 1/2 + R(2) (exact, 100 random laws)
+PASS adjustable retention: weight rho >= 1/2 times bump height gives l^2/[576(k+1)^2]
+RESULT: PASS

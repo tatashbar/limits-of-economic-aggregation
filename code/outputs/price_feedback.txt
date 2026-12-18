@@ -1,0 +1,14 @@
+PASS V formula from the defining minimum
+PASS V(2) = 1/2
+PASS V(2-d) = 1/2 - d^2/4
+PASS |V''| = 1/2
+PASS V'(s) = min(s,2-s)/2
+PASS V is C^1 at s=1
+PASS |g(v)-g(w)|/2 <= (1-g(v))|v-w| on 20000 random rational pairs
+PASS identity (g(v)-g(w))/2 = (v_+-w_+)/((1+2v_+)(1+2w_+))
+PASS d_1 >= (1-rho) 2 L eps_k/(1+2L) whenever eps_k <= 1/2
+PASS 1/d_{h-1} <= Lambda^{-(h-2)}/d_1 + 2L/(Lambda-1) along the exact recursion (80 digits)
+PASS free-model recursion converges to D* = (L-1)/(2L), so the floor of Theorem 7.1 is (L-1)/(4L)
+PASS Theorem 2.1 interpolation and decoder errors <= eps_k (numerical, k=1..4)
+PASS Theorem 7.1 scheme: date-t error <= max(1,Lambda)^t eps_k (numerical; worst ratio 0.985)
+RESULT: PASS

@@ -1,0 +1,36 @@
+PASS T0: sorted two-pointer count equals brute-force double sum (m <= 7, four rationals)
+
+T1: R_m = 2^m F_m(lam) at rational lam (exact).  Columns: m, R_m, log2(R_m)/m
+  lam = 5113/10000 = 0.5113: m=14:R=1.334(0.030)  m=16:R=1.326(0.025)  m=18:R=1.385(0.026)  m=20:R=1.444(0.027)
+  lam = 5731/10000 = 0.5731: m=14:R=1.614(0.049)  m=16:R=1.730(0.049)  m=18:R=1.714(0.043)  m=20:R=1.760(0.041)
+  lam = 6029/10000 = 0.6029: m=14:R=1.651(0.052)  m=16:R=1.757(0.051)  m=18:R=1.852(0.049)  m=20:R=1.877(0.045)
+  lam = 6427/10000 = 0.6427: m=14:R=1.807(0.061)  m=16:R=1.705(0.048)  m=18:R=1.731(0.044)  m=20:R=1.724(0.039)
+  lam = 6991/10000 = 0.6991: m=14:R=1.716(0.056)  m=16:R=1.725(0.049)  m=18:R=1.872(0.050)  m=20:R=1.842(0.044)
+  lam = 7243/10000 = 0.7243: m=14:R=3.157(0.118)  m=16:R=2.063(0.065)  m=18:R=1.736(0.044)  m=20:R=1.655(0.036)
+  lam = 7517/10000 = 0.7517: m=14:R=1.676(0.053)  m=16:R=1.653(0.045)  m=18:R=1.596(0.037)  m=20:R=1.642(0.036)
+  lam = 7901/10000 = 0.7901: m=14:R=1.582(0.047)  m=16:R=1.394(0.030)  m=18:R=1.478(0.031)  m=20:R=1.509(0.030)
+  lam = 6582/10007 = 0.6577: m=12:R=1.603(0.057)  m=14:R=1.518(0.043)  m=16:R=1.585(0.042)  m=18:R=1.666(0.041)
+  lam = 5063/10007 = 0.5059: m=12:R=1.151(0.017)  m=14:R=1.194(0.018)  m=16:R=1.231(0.019)  m=18:R=1.255(0.018)
+  lam = 7364/10007 = 0.7359: m=12:R=2.014(0.084)  m=14:R=2.060(0.074)  m=16:R=1.871(0.056)  m=18:R=1.709(0.043)
+  lam = 6100/10007 = 0.6096: m=12:R=2.085(0.088)  m=14:R=1.917(0.067)  m=16:R=1.794(0.053)  m=18:R=1.772(0.046)
+PASS T1: F_m >= 2^-m and 2^m F_m <= 1 + 2m at all 12 rational parameters, m up to 18-20
+
+T2: lam = (sqrt5-1)/2 (Pisot reciprocal), exact.
+  m=4: distinct values 12, R_m = 1.500, log2(R_m)/m = 0.146
+  m=6: distinct values 33, R_m = 2.312, log2(R_m)/m = 0.202
+  m=8: distinct values 88, R_m = 3.562, log2(R_m)/m = 0.229
+  m=10: distinct values 232, R_m = 5.484, log2(R_m)/m = 0.246
+  m=12: distinct values 609, R_m = 8.441, log2(R_m)/m = 0.256
+  m=14: distinct values 1596, R_m = 12.992, log2(R_m)/m = 0.264
+  m=16: distinct values 4180, R_m = 19.996, log2(R_m)/m = 0.270
+PASS T2: at the golden-ratio exception R_m grows geometrically (ratio > 1.4 per two digits, m = 10..16)
+PASS T3: translated-box bound Pr(Z-Z' in c+box(A 2^-T)) <= (2A+3)^q J_q(m,T) in 486 exact cases
+PASS T4: jet(lam^l P) = lam^l L_l jet(P), L_l unit lower triangular, inverse L_{-l} (exact)
+
+T5: mean of 2^m F_m over 25 rationals in [0.52, 0.66] (Benjamini-Solomyak range), exact values
+  m=8: mean R_m = 1.5684
+  m=12: mean R_m = 1.7236
+  m=16: mean R_m = 1.7703
+PASS T5: averaged R_m stays bounded (< 4) on the BS range (illustration, m = 8, 12, 16)
+
+RESULT: PASS

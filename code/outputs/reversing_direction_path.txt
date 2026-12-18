@@ -1,0 +1,6 @@
+PASS w(t) is an eigenvector of P(p(t)) with eigenvalue trace P at all 961 points (exact)
+PASS eigenvalue >= 1/8 along the path, minimum 1/8 exactly at (-1/4, 3/4) and (1/4, 3/4)
+PASS P = 0 on the closed central square ||(x,y)||_inf <= 1/2 (grid of spacing 1/20, exact)
+PASS w(0) = (-1, 0) and w(1) = -w(0)
+wrote paper/reversing_direction_path.pdf
+RESULT: PASS

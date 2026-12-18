@@ -1,0 +1,11 @@
+PASS B.1 lower bound: annihilation, unit parts, gap 2^-r l^r/n, half gap = printed bound (r<=4, n<=5)
+PASS B.1 decoder error within the printed upper bound (r<=4, m<=5, 41 thresholds); largest error/bound = 1.000
+PASS pooled-quantile routine: total length 2 and int_0^2 Q = 1/2 + E x
+PASS decoder Lipschitz bounds r2^(r-1)+2pen and r2^r+1+4pen stay below L_r=(r+2)^2 4^r (r<=20)
+PASS tent integral (2/n)^3/48, sum 1/(12N^2), quarter 1/(48N^2), first-date 1/(144N^3)
+PASS signed welfare gaps: difference equals rho^j(1-rho^j) int (Q+ - Q-)^2 (200 exact cases)
+PASS 2 rho (1-rho^{2j})/(1+rho) <= min(1, 8 B) with B over dates 0..j (rho in steps of 1/40, j < 80)
+PASS prefix errors of C_hat: <= 2 delta^3 (point targets), <= 2 delta^2 (general targets), random cases
+PASS secant slopes: total variation <= 2; intercepts |.| <= 2 with variation <= 7
+PASS constants 7, 9 = 2 + 7 and 15 = 9 + 2(1 + 2)
+RESULT: PASS

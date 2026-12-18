@@ -1,0 +1,13 @@
+10.1 constants: B(1+g/(1-g/2)) = 33B/31 <= 11B/10; 1 + A/R = 1.55 <= 2
+10.2 reference slopes, J bound 2L, K_j + b_j <= 64(2B)^j (j<60) checked for B in ['4', '9/2', '5', '8', '13', '64', '1000']
+stored coordinates: j<=3M, sum n_j <= 4n, 64n(2B)^{3M} <= V^M for M<40
+decoder, B = 4: Lip(sigma) <= 204.95 (formula without the 1/R term 204.76), saving report <= 445.71 < 512
+decoder, B = 9/2: Lip(sigma) <= 198.77 (formula without the 1/R term 198.60), saving report <= 441.08 < 512
+decoder, B = 5: Lip(sigma) <= 193.83 (formula without the 1/R term 193.68), saving report <= 437.37 < 512
+decoder, B = 8: Lip(sigma) <= 177.14 (formula without the 1/R term 177.05), saving report <= 424.86 < 512
+decoder, B = 13: Lip(sigma) <= 166.45 (formula without the 1/R term 166.39), saving report <= 416.84 < 512
+decoder, B = 64: Lip(sigma) <= 152.81 (formula without the 1/R term 152.80), saving report <= 406.61 < 512
+decoder, B = 1000: Lip(sigma) <= 149.56 (formula without the 1/R term 149.56), saving report <= 404.17 < 512
+largest over B >= 4 (at B = 4): Lip(sigma) <= 204.95 < 205, saving report <= 445.71 < 512
+10.3: r - r0 <= 7, r >= 7, net slot savings >= q for all 2^{h-1} <= k < 2^{h+1}-2, h <= 25; E and array ranges
+RESULT: PASS

@@ -1,0 +1,19 @@
+PASS k_* formula of (3) equals brute-force minimum on 65 tolerances
+   k_*(0.01) = 5  k_*(0.001) = 16
+PASS printed example: 1% needs 5 and 0.1% needs 16 coordinates
+PASS node geometry, interval errors d^2/2, b=(2+sqrt2)d, reconstruction curvature (k=1..15)
+PASS first interval: (1/2) int |...| = [t^2-2(t-d)^2]/4, maximum d^2/2 at t=2d, zero at t=b
+   k=3 law A masses: [(0.0, 0.1907), (0.4605, 0.5395), (1.0, 0.2698)]
+   k=3 law B masses: [(0.1907, 0.4605), (0.7302, 0.5395)]
+   k=3 gaps D(x_i)/(2 eps_3): [0.0, 1.0, -1.0, 1.0, -1.0]
+PASS explicit pair: probability laws, disjoint, equal samples R(s_i), gap +-d^2 = +-2eps_k (k=1..8)
+PASS Lemma 2.2 on 12 random atomic laws: R(0)=0, |R|<=1/2, |R'|<=min(s,2-s)/2, formula (4), sup isometry
+PASS upper bound: interpolant within eps_k of R and forecast error <= eps_k for C and W (k=1..6)
+   k=1: worst observed C error 0.085786  eps_k 0.085786
+   k=2: worst observed C error 0.034114  eps_k 0.034114
+   k=3: worst observed C error 0.018192  eps_k 0.018192
+   k=4: worst observed C error 0.011283  eps_k 0.011283
+   k=5: worst observed C error 0.007676  eps_k 0.007676
+   k=6: worst observed C error 0.005557  eps_k 0.005557
+PASS explicit pair: same stored samples, gap 2 eps_k at the nodes (float, k=1..5)
+RESULT: PASS

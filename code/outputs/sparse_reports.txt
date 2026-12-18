@@ -1,0 +1,37 @@
+d=1: B_d = 6 (about 6); decoder bound 4 n B_d = 72
+PASS d=1: image = nonnegative vectors with <= d positive entries and sum <= 1
+   k=0: scheme worst error 1/2 (formula 1/2)
+   k=1: scheme worst error 1/2 (formula 1/2)
+   k=2: scheme worst error 0 (formula 0)
+   k=3: scheme worst error 0 (formula 0)
+PASS d=1: scheme error equals the formula (attained) and is 0 for k >= 2d
+PASS d=1: encoder nonexpansive in TV with values in [-1,1]
+PASS d=1: recovery Lipschitz <= 4 n B_d on codes
+PASS d=1: decoder-four variant exact, nonexpansive encoder, decoder ratio <= 4
+d=2: B_d = 315 (about 315); decoder bound 4 n B_d = 6300
+PASS d=2: image = nonnegative vectors with <= d positive entries and sum <= 1
+   k=0: scheme worst error 1/2 (formula 1/2)
+   k=1: scheme worst error 1/2 (formula 1/2)
+   k=2: scheme worst error 1/4 (formula 1/4)
+   k=3: scheme worst error 1/4 (formula 1/4)
+   k=4: scheme worst error 0 (formula 0)
+   k=5: scheme worst error 0 (formula 0)
+PASS d=2: scheme error equals the formula (attained) and is 0 for k >= 2d
+PASS d=2: encoder nonexpansive in TV with values in [-1,1]
+PASS d=2: recovery Lipschitz <= 4 n B_d on codes
+PASS d=2: decoder-four variant exact, nonexpansive encoder, decoder ratio <= 4
+d=3: B_d = 16380 (about 1.638e+04); decoder bound 4 n B_d = 4.586e+05
+PASS d=3: image = nonnegative vectors with <= d positive entries and sum <= 1
+   k=0: scheme worst error 1/2 (formula 1/2)
+   k=1: scheme worst error 1/2 (formula 1/2)
+   k=2: scheme worst error 1/4 (formula 1/4)
+   k=3: scheme worst error 1/4 (formula 1/4)
+   k=4: scheme worst error 1/6 (formula 1/6)
+   k=5: scheme worst error 1/6 (formula 1/6)
+   k=6: scheme worst error 0 (formula 0)
+   k=7: scheme worst error 0 (formula 0)
+PASS d=3: scheme error equals the formula (attained) and is 0 for k >= 2d
+PASS d=3: encoder nonexpansive in TV with values in [-1,1]
+PASS d=3: recovery Lipschitz <= 4 n B_d on codes
+PASS d=3: decoder-four variant exact, nonexpansive encoder, decoder ratio <= 4
+RESULT: PASS

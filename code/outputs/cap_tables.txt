@@ -1,0 +1,65 @@
+PASS 2019: cell counts sum to the printed totals (163589, 165250)
+PASS 2019: censored bands start at the caps A=128400, B=132900
+PASS 2019: prior cash equals the closed form tau(B-A)s(1-(B-A)/(2(D-A)))
+PASS 2020: cell counts sum to the printed totals (165250, 163764)
+PASS 2020: censored bands start at the caps A=132900, B=137700
+PASS 2020: prior cash equals the closed form tau(B-A)s(1-(B-A)/(2(D-A)))
+PASS 2021: cell counts sum to the printed totals (163764, 164719)
+PASS 2021: censored bands start at the caps A=137700, B=142800
+PASS 2021: prior cash equals the closed form tau(B-A)s(1-(B-A)/(2(D-A)))
+PASS 2022: cell counts sum to the printed totals (164719, 168479)
+PASS 2022: censored bands start at the caps A=142800, B=147000
+PASS 2022: prior cash equals the closed form tau(B-A)s(1-(B-A)/(2(D-A)))
+PASS 2023: cell counts sum to the printed totals (168479, 170248)
+PASS 2023: censored bands start at the caps A=147000, B=160200
+PASS 2023: prior cash equals the closed form tau(B-A)s(1-(B-A)/(2(D-A)))
+
+Year  New cap  Prior cash  Later cash range   Prior util  Later util range
+2019   132900    16.9419  [17.5318, 21.9688]    10.2831  [9.1210, 15.1146]
+PASS 2019: table row matches to two decimals
+PASS 2019: uncompressed prior cash lies below the later cash interval
+PASS 2019: prior utility lies inside the later utility interval
+2020   137700    18.0318  [18.7595, 25.1416]    10.8529  [9.7731, 17.0139]
+PASS 2020: table row matches to two decimals
+PASS 2020: uncompressed prior cash lies below the later cash interval
+PASS 2020: prior utility lies inside the later utility interval
+2021   142800    19.1161  [21.3796, 25.5497]    11.4021  [11.2291, 17.0081]
+PASS 2021: table row matches to two decimals
+PASS 2021: uncompressed prior cash lies below the later cash interval
+PASS 2021: prior utility lies inside the later utility interval
+2022   147000    16.5654  [18.4606, 20.5966]     9.7962  [9.6449, 13.4899]
+PASS 2022: table row matches to two decimals
+PASS 2022: uncompressed prior cash lies below the later cash interval
+PASS 2022: prior utility lies inside the later utility interval
+2023   160200    50.7939  [54.7593, 63.3681]    29.5697  [28.9218, 39.5493]
+PASS 2023: table row matches to two decimals
+PASS 2023: uncompressed prior cash lies below the later cash interval
+PASS 2023: prior utility lies inside the later utility interval
+
+2019: gap later-lower minus prior-max = 0.040294, rounding allowance = 0.015273
+PASS 2019: gap matches printed 0.040
+PASS 2019: rounding allowance below 0.019
+PASS 2019: gap survives rounding
+2020: gap later-lower minus prior-max = 0.058838, rounding allowance = 0.016282
+PASS 2020: gap matches printed 0.059
+PASS 2020: rounding allowance below 0.019
+PASS 2020: gap survives rounding
+2021: gap later-lower minus prior-max = 1.447623, rounding allowance = 0.018287
+PASS 2021: gap matches printed 1.448
+PASS 2021: rounding allowance below 0.019
+PASS 2021: gap survives rounding
+2022: gap later-lower minus prior-max = 1.263817, rounding allowance = 0.015633
+PASS 2022: gap matches printed 1.264
+PASS 2022: rounding allowance below 0.019
+PASS 2022: gap survives rounding
+2023: gap later-lower minus prior-max = -3.259658, rounding allowance = 0.050729
+PASS 2023: unrestricted prior range is [0, 58.02]
+PASS 2023: the range [0, 58.02] overlaps the later cash interval
+PASS rounding bound R m/(2N-m) holds on 300 random exact instances (R=1)
+PASS 2023 prior cash with D=175000 is 44.3430 (printed 44.34)
+PASS 2023 prior cash with D=250000 is 54.3012 (printed 54.30)
+PASS unrestricted guarantee tau(D-A) eps_k = 3286 eps_k for the 2022 base
+PASS hypothesis A/D >= 2/(3-tau) holds for the 2022 base
+PASS smallest k with 3286 eps_k <= 1 is 28 (printed 28)
+PASS error interval [dist(a,[l,r]), max(|a-l|,|a-r|)] attained on the grid (2000 cases)
+RESULT: PASS

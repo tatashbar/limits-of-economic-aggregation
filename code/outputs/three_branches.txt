@@ -1,0 +1,8 @@
+PASS image = three unit segments meeting at the origin
+PASS constant prediction 1/2 has error exactly 1/2
+PASS for linear scalar codes the middle-vertex code is attained on the opposite edge, report gap 1
+PASS encoder (x1, x2) nonexpansive in total variation
+PASS decoder exact on laws with Lipschitz ratio <= 4
+PASS ratio 4 attained (third report)
+largest sampled ratio: 4
+RESULT: PASS
