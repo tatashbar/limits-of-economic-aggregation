@@ -5,16 +5,15 @@ authors:
   - family-names: "Atashbar"
     given-names: "Tohid"
     orcid: "https://orcid.org/0009-0006-9907-2777"
-version: "1.1"
-doi: "10.5281/zenodo.25435443"
-date-released: "2026-12-19"
+version: "1.2"
+date-released: "2026-12-23"
 license: CC-BY-4.0
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25400047"
     description: "All versions"
 repository-code: "https://github.com/tatashbar/limits-of-economic-aggregation"
-abstract: "The Limits of Economic Policy \u2014 Research Series, Paper IV. A policymaker stores k real statistics of a population before learning which reforms will follow. We measure worst-case forecast errors over all initial distributions and policy paths under stated Lipschitz budgets. In a transfer economy whose reforms mix pooled quantiles, the exact joint error for demand and surplus across all thresholds is 1/[2(1+sqrt(2) k)^2] at every horizon, and the lower bound holds for every continuous encoder. With two thresholds, exact forecasts need twice as many coordinates as there are distinct policy histories, and their packing count gives each tolerance's budget up to constants. For almost every retention rate rho in (1/2,1) the long-run demand error is (1+k)^(-2-3 log2(1/rho)+o(1)), using a restricted projection theorem of Gan, Guo and Wang; for some rates no power law holds. For general economies we give rank tests and finite certificates of impossibility; no algorithm decides all computable Lipschitz cases. A d-dimensional set of reports can require 2d+1 coordinates at one date. Under price feedback we find the long-run error at every budget. With price-sensitive private deposits, switching policies raises the exact price dimension from h to 2^(h+1)-2. Five changes to the Social Security taxable maximum separate compression error from a mistaken population forecast. This is Paper IV of the series \"The Limits of Economic Policy\", which has eight papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed."
+abstract: "The Limits of Economic Policy \u2014 Research Series, Paper IV. A policymaker stores k real statistics of a population before learning which reforms will follow. We measure worst-case forecast errors over all initial distributions and policy paths under stated Lipschitz budgets. In a transfer economy whose reforms mix pooled quantiles, the exact joint error for demand and surplus across all thresholds is 1/[2(1+sqrt(2) k)^2] at every horizon, and the lower bound holds for every continuous encoder. With two thresholds, exact forecasts need twice as many coordinates as there are distinct policy histories, and their packing count gives each tolerance's budget up to constants. For almost every retention rate rho in (1/2,1) the long-run demand error is (1+k)^(-2-3 log2(1/rho)+o(1)), using a restricted projection theorem of Gan, Guo and Wang; for some rates no power law holds. For general economies we give rank tests and finite certificates of impossibility; no algorithm decides all computable Lipschitz cases. A d-dimensional set of reports can require 2d+1 coordinates at one date. Under price feedback we find the long-run error at every budget. With price-sensitive private deposits, switching policies raises the exact price dimension from h to 2^(h+1)-2. Five changes to the Social Security taxable maximum separate compression error from a mistaken population forecast. This is Paper IV of the series \"The Limits of Economic Policy\", which has eleven papers; the footnote on page 1 lists them with their repositories. The paper has not yet been peer reviewed."
 keywords:
   - "exact aggregation"
   - "heterogeneous agents"
