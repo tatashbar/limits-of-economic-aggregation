@@ -17,7 +17,7 @@ The Limits of Economic Policy — Research Series, Paper IV. The series has elev
 - Paper XI: [The Limits of Monetary Diagnosis: When the Gaps Are Unknown but the Policy Is Clear. Natural Interest Rates, Potential Output, and Fiscal Capacity under Debt-Service Feedback](https://github.com/tatashbar/limits-of-monetary-diagnosis), DOI 10.5281/zenodo.25577768
 
 Tohid Atashbar. Version 1.2, 23 December 2026. Not yet peer reviewed.
-DOI: https://doi.org/10.5281/zenodo.25400047 (all versions). Version 1.2: to be added after the release
+DOI: https://doi.org/10.5281/zenodo.25400047 (all versions). Version 1.2: https://doi.org/10.5281/zenodo.25580601
 
 ## What this is
 
